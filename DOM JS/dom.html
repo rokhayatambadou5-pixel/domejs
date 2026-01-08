@@ -1,0 +1,40 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guichet automatique</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+
+    <div class="main-wrapper"> <!-- Le conteneur principal qui contient tout -->
+        <div class="card">   <!-- La carte du guichet -->
+            <div class="display-area"> <!--zone d'affichage  -->
+               
+                <div class="status-message">  <!--statut du message   -->
+                    <span id="badge-max" class="badge max">⚠️ MAX</span>
+                    <span id="badge-min" class="badge min">🛑 MIN</span>
+                </div>
+
+                <div class="counter-container"><!--Le compteur  -->
+                    <h1 id="counter" class="counter-val blue">0</h1>
+                    <p class="label">CLIENT SUIVANT</p>
+                </div>
+            </div>
+
+            <div class="controls"> <!-- Les boutons de contrôle -->
+                <button id="btn-dec" class="btn btn-red">−</button>
+                <button id="btn-reset" class="btn btn-reset">↺</button>
+                <button id="btn-inc" class="btn btn-green">+</button>
+            </div>
+        </div>
+    </div>
+
+   
+</body>
+</html>
+    <script src="dom.js"></script>
+</body>
+</html>
